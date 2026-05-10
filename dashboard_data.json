@@ -1,0 +1,31 @@
+{
+    "total_events": 20,
+    "critical_alerts": 2,
+    "recent_alerts": [
+        {
+            "time": "2026-05-10 19:23:55",
+            "ip": "79.7.150.178",
+            "message": "Vulnerabilidade de SQL Injection."
+        },
+        {
+            "time": "2026-05-10 19:23:58",
+            "ip": "110.134.113.38",
+            "message": "Vulnerabilidade de SQL Injection."
+        }
+    ],
+    "threat_level": "Low",
+    "ip_activity": [
+        {
+            "ip": "172.171.101.234",
+            "count": 1
+        },
+        {
+            "ip": "28.246.220.248",
+            "count": 1
+        },
+        {
+            "ip": "142.115.245.97",
+            "count": 1
+        }
+    ]
+}
